@@ -1,0 +1,21 @@
+{
+  "name": "com.techcosmos.core",
+  "displayName": "Tech-Cosmos Core",
+  "version": "1.1.0",
+  "description": "Engine-agnostic shared primitives for Tech-Cosmos frameworks: identifiers, 3D vectors, blackboards, and result types. Contains no gameplay logic and no references to other Tech-Cosmos packages.",
+  "keywords": [
+    "framework",
+    "core",
+    "primitives",
+    "decoupled",
+    "tech-cosmos"
+  ],
+  "category": "Framework",
+  "author": {
+    "name": "Tech-Cosmos",
+    "email": "3427463164@qq.com",
+    "url": "https://github.com/PeterParkers007/Tech-Cosmos"
+  },
+  "unity": "2022.3",
+  "unityRelease": "0f1"
+}
